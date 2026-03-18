@@ -3,6 +3,8 @@
 
 ## Contenido del taller
 
+Este taller tiene como objetivo aplicar los conceptos básicos de programación en Java relacionados con estructuras lineales, como arreglos, matrices y listas dinámicas (ArrayList). A lo largo de los ejercicios se desarrollan programas que permiten generar, recorrer, modificar y analizar datos, utilizando principios de programación orientada a objetos como la separación en clases, organización del código y reutilización de métodos
+
 ###  Arreglos
 
 1. Números primos
